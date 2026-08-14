@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portable Release Audit"
+  short_description: "Audit exact artifacts before delivery or publication"
+  default_prompt: "Use $portable-release-audit to assess this exact artifact before it is published or delivered."

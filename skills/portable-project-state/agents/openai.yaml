@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portable Project State"
+  short_description: "Recover trustworthy project state before continuing"
+  default_prompt: "Use $portable-project-state to recover the verified state of this project before making changes."
