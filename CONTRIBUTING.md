@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions should keep the toolkit tool-neutral, dependency-light, and safe by default.
+Contributions should keep the toolkit usable across AI coding assistants, dependency-light, and safe by default.
 
 ## Before Opening a Pull Request
 

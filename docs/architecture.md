@@ -2,7 +2,7 @@
 
 ## Goal
 
-The toolkit adds durable coordination and evidence around AI-assisted development without depending on a specific model, IDE, message transport, or orchestration service.
+The toolkit adds durable coordination and evidence around AI-assisted development. Its project files and standard-library helpers can be used across different models, IDEs, message transports, and coding assistants.
 
 ## Four Layers
 

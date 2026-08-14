@@ -1,6 +1,6 @@
 ---
 name: portable-ai-collaboration
-description: Set up or operate a portable, tool-neutral collaboration workflow for AI-assisted software and AI application development. Use for Vibe Coding, multi-session or multi-agent work, role boundaries, task handoffs, visible progress updates, blockers, reviews, rework, acceptance, and context recovery across different AI assistants. Do not add project files unless the user asks to initialize or adopt the workflow.
+description: Set up or operate a portable collaboration workflow that works across AI coding assistants for software and AI application development. Use for Vibe Coding, multi-session or multi-agent work, role boundaries, task handoffs, visible progress updates, blockers, reviews, rework, acceptance, and context recovery across different AI assistants. Do not add project files unless the user asks to initialize or adopt the workflow.
 ---
 
 # Portable AI Collaboration

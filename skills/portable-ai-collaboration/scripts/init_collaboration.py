@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Initialize or inspect a small tool-neutral AI collaboration scaffold."""
+"""Initialize or inspect a small cross-assistant AI collaboration scaffold."""
 
 from __future__ import annotations
 
