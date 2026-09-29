@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portable Worklog"
+  short_description: "Keep opt-in work records, handoffs, and reports"
+  default_prompt: "Use $portable-worklog to record this verified work only because I am explicitly requesting it."
